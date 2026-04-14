@@ -1,0 +1,9 @@
+.cache/
+.build/
+.uv-cache/
+.venv/
+uv.lock
+dist/
+__pycache__/
+*.pyc
+*.egg-info/

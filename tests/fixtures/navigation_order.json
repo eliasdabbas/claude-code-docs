@@ -1,0 +1,560 @@
+{
+  "chapters": [
+    {
+      "title": "Getting started",
+      "landing_url": "https://code.claude.com/docs/en/overview",
+      "groups": [
+        {
+          "label": "Getting started",
+          "pages": [
+            {
+              "title": "Overview",
+              "canonical_url": "https://code.claude.com/docs/en/overview"
+            },
+            {
+              "title": "Quickstart",
+              "canonical_url": "https://code.claude.com/docs/en/quickstart"
+            },
+            {
+              "title": "Changelog",
+              "canonical_url": "https://code.claude.com/docs/en/changelog"
+            }
+          ]
+        },
+        {
+          "label": "Core concepts",
+          "pages": [
+            {
+              "title": "How Claude Code works",
+              "canonical_url": "https://code.claude.com/docs/en/how-claude-code-works"
+            },
+            {
+              "title": "Extend Claude Code",
+              "canonical_url": "https://code.claude.com/docs/en/features-overview"
+            },
+            {
+              "title": "Explore the .claude directory",
+              "canonical_url": "https://code.claude.com/docs/en/claude-directory"
+            },
+            {
+              "title": "Explore the context window",
+              "canonical_url": "https://code.claude.com/docs/en/context-window"
+            }
+          ]
+        },
+        {
+          "label": "Use Claude Code",
+          "pages": [
+            {
+              "title": "Store instructions and memories",
+              "canonical_url": "https://code.claude.com/docs/en/memory"
+            },
+            {
+              "title": "Permission modes",
+              "canonical_url": "https://code.claude.com/docs/en/permission-modes"
+            },
+            {
+              "title": "Common workflows",
+              "canonical_url": "https://code.claude.com/docs/en/common-workflows"
+            },
+            {
+              "title": "Best practices",
+              "canonical_url": "https://code.claude.com/docs/en/best-practices"
+            }
+          ]
+        },
+        {
+          "label": "Platforms and integrations",
+          "pages": [
+            {
+              "title": "Overview",
+              "canonical_url": "https://code.claude.com/docs/en/platforms"
+            },
+            {
+              "title": "Remote Control",
+              "canonical_url": "https://code.claude.com/docs/en/remote-control"
+            },
+            {
+              "title": "Claude Code on the web",
+              "canonical_url": "https://code.claude.com/docs/en/chrome"
+            },
+            {
+              "title": "Computer use (preview)",
+              "canonical_url": "https://code.claude.com/docs/en/computer-use"
+            },
+            {
+              "title": "Visual Studio Code",
+              "canonical_url": "https://code.claude.com/docs/en/vs-code"
+            },
+            {
+              "title": "JetBrains IDEs",
+              "canonical_url": "https://code.claude.com/docs/en/jetbrains"
+            },
+            {
+              "title": "Code review & CI/CD",
+              "canonical_url": "https://code.claude.com/docs/en/slack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Build with Claude Code",
+      "landing_url": "https://code.claude.com/docs/en/sub-agents",
+      "groups": [
+        {
+          "label": "Agents",
+          "pages": [
+            {
+              "title": "Create custom subagents",
+              "canonical_url": "https://code.claude.com/docs/en/sub-agents"
+            },
+            {
+              "title": "Run agent teams",
+              "canonical_url": "https://code.claude.com/docs/en/agent-teams"
+            }
+          ]
+        },
+        {
+          "label": "Tools and plugins",
+          "pages": [
+            {
+              "title": "Model Context Protocol (MCP)",
+              "canonical_url": "https://code.claude.com/docs/en/mcp"
+            },
+            {
+              "title": "Discover and install prebuilt plugins",
+              "canonical_url": "https://code.claude.com/docs/en/discover-plugins"
+            },
+            {
+              "title": "Create plugins",
+              "canonical_url": "https://code.claude.com/docs/en/plugins"
+            },
+            {
+              "title": "Extend Claude with skills",
+              "canonical_url": "https://code.claude.com/docs/en/skills"
+            }
+          ]
+        },
+        {
+          "label": "Automation",
+          "pages": [
+            {
+              "title": "Automate with hooks",
+              "canonical_url": "https://code.claude.com/docs/en/hooks-guide"
+            },
+            {
+              "title": "Push external events to Claude",
+              "canonical_url": "https://code.claude.com/docs/en/channels"
+            },
+            {
+              "title": "Run prompts on a schedule",
+              "canonical_url": "https://code.claude.com/docs/en/scheduled-tasks"
+            },
+            {
+              "title": "Programmatic usage",
+              "canonical_url": "https://code.claude.com/docs/en/headless"
+            }
+          ]
+        },
+        {
+          "label": "Troubleshooting",
+          "pages": [
+            {
+              "title": "Troubleshooting",
+              "canonical_url": "https://code.claude.com/docs/en/troubleshooting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Deployment",
+      "landing_url": "https://code.claude.com/docs/en/third-party-integrations",
+      "groups": [
+        {
+          "label": "Deployment",
+          "pages": [
+            {
+              "title": "Overview",
+              "canonical_url": "https://code.claude.com/docs/en/third-party-integrations"
+            },
+            {
+              "title": "Amazon Bedrock",
+              "canonical_url": "https://code.claude.com/docs/en/amazon-bedrock"
+            },
+            {
+              "title": "Google Vertex AI",
+              "canonical_url": "https://code.claude.com/docs/en/google-vertex-ai"
+            },
+            {
+              "title": "Microsoft Foundry",
+              "canonical_url": "https://code.claude.com/docs/en/microsoft-foundry"
+            },
+            {
+              "title": "Network configuration",
+              "canonical_url": "https://code.claude.com/docs/en/network-config"
+            },
+            {
+              "title": "LLM gateway",
+              "canonical_url": "https://code.claude.com/docs/en/llm-gateway"
+            },
+            {
+              "title": "Development containers",
+              "canonical_url": "https://code.claude.com/docs/en/devcontainer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administration",
+      "landing_url": "https://code.claude.com/docs/en/setup",
+      "groups": [
+        {
+          "label": "Administration",
+          "pages": [
+            {
+              "title": "Advanced setup",
+              "canonical_url": "https://code.claude.com/docs/en/setup"
+            },
+            {
+              "title": "Authentication",
+              "canonical_url": "https://code.claude.com/docs/en/authentication"
+            },
+            {
+              "title": "Security",
+              "canonical_url": "https://code.claude.com/docs/en/security"
+            },
+            {
+              "title": "Server-managed settings",
+              "canonical_url": "https://code.claude.com/docs/en/server-managed-settings"
+            },
+            {
+              "title": "Data usage",
+              "canonical_url": "https://code.claude.com/docs/en/data-usage"
+            },
+            {
+              "title": "Zero data retention",
+              "canonical_url": "https://code.claude.com/docs/en/zero-data-retention"
+            },
+            {
+              "title": "Monitoring",
+              "canonical_url": "https://code.claude.com/docs/en/monitoring-usage"
+            },
+            {
+              "title": "Costs",
+              "canonical_url": "https://code.claude.com/docs/en/costs"
+            },
+            {
+              "title": "Track team usage with analytics",
+              "canonical_url": "https://code.claude.com/docs/en/analytics"
+            },
+            {
+              "title": "Create and distribute a plugin marketplace",
+              "canonical_url": "https://code.claude.com/docs/en/plugin-marketplaces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Configuration",
+      "landing_url": "https://code.claude.com/docs/en/settings",
+      "groups": [
+        {
+          "label": "Configuration",
+          "pages": [
+            {
+              "title": "Settings",
+              "canonical_url": "https://code.claude.com/docs/en/settings"
+            },
+            {
+              "title": "Permissions",
+              "canonical_url": "https://code.claude.com/docs/en/permissions"
+            },
+            {
+              "title": "Sandboxing",
+              "canonical_url": "https://code.claude.com/docs/en/sandboxing"
+            },
+            {
+              "title": "Terminal configuration",
+              "canonical_url": "https://code.claude.com/docs/en/terminal-config"
+            },
+            {
+              "title": "Fullscreen rendering",
+              "canonical_url": "https://code.claude.com/docs/en/fullscreen"
+            },
+            {
+              "title": "Model configuration",
+              "canonical_url": "https://code.claude.com/docs/en/model-config"
+            },
+            {
+              "title": "Speed up responses with fast mode",
+              "canonical_url": "https://code.claude.com/docs/en/fast-mode"
+            },
+            {
+              "title": "Voice dictation",
+              "canonical_url": "https://code.claude.com/docs/en/voice-dictation"
+            },
+            {
+              "title": "Output styles",
+              "canonical_url": "https://code.claude.com/docs/en/output-styles"
+            },
+            {
+              "title": "Customize status line",
+              "canonical_url": "https://code.claude.com/docs/en/statusline"
+            },
+            {
+              "title": "Customize keyboard shortcuts",
+              "canonical_url": "https://code.claude.com/docs/en/keybindings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "landing_url": "https://code.claude.com/docs/en/cli-reference",
+      "groups": [
+        {
+          "label": "Reference",
+          "pages": [
+            {
+              "title": "CLI reference",
+              "canonical_url": "https://code.claude.com/docs/en/cli-reference"
+            },
+            {
+              "title": "Commands",
+              "canonical_url": "https://code.claude.com/docs/en/commands"
+            },
+            {
+              "title": "Environment variables",
+              "canonical_url": "https://code.claude.com/docs/en/env-vars"
+            },
+            {
+              "title": "Tools reference",
+              "canonical_url": "https://code.claude.com/docs/en/tools-reference"
+            },
+            {
+              "title": "Interactive mode",
+              "canonical_url": "https://code.claude.com/docs/en/interactive-mode"
+            },
+            {
+              "title": "Checkpointing",
+              "canonical_url": "https://code.claude.com/docs/en/checkpointing"
+            },
+            {
+              "title": "Hooks reference",
+              "canonical_url": "https://code.claude.com/docs/en/hooks"
+            },
+            {
+              "title": "Plugins reference",
+              "canonical_url": "https://code.claude.com/docs/en/plugins-reference"
+            },
+            {
+              "title": "Channels reference",
+              "canonical_url": "https://code.claude.com/docs/en/channels-reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Agent SDK",
+      "landing_url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "groups": [
+        {
+          "label": "Agent SDK",
+          "pages": [
+            {
+              "title": "Overview",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/overview"
+            },
+            {
+              "title": "Quickstart",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/quickstart"
+            }
+          ]
+        },
+        {
+          "label": "Core concepts",
+          "pages": [
+            {
+              "title": "How the agent loop works",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/agent-loop"
+            },
+            {
+              "title": "Use Claude Code features",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/claude-code-features"
+            },
+            {
+              "title": "Work with sessions",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/sessions"
+            }
+          ]
+        },
+        {
+          "label": "Input and output",
+          "pages": [
+            {
+              "title": "Streaming Input",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/streaming-vs-single-mode"
+            },
+            {
+              "title": "Handle approvals and user input",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/user-input"
+            },
+            {
+              "title": "Stream responses in real-time",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/streaming-output"
+            },
+            {
+              "title": "Get structured output from agents",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/structured-outputs"
+            }
+          ]
+        },
+        {
+          "label": "Extend with tools",
+          "pages": [
+            {
+              "title": "Give Claude custom tools",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/custom-tools"
+            },
+            {
+              "title": "Connect to external tools with MCP",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/mcp"
+            },
+            {
+              "title": "Scale to many tools with tool search",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/tool-search"
+            },
+            {
+              "title": "Subagents in the SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/subagents"
+            }
+          ]
+        },
+        {
+          "label": "Customize behavior",
+          "pages": [
+            {
+              "title": "Modifying system prompts",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts"
+            },
+            {
+              "title": "Slash Commands in the SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/slash-commands"
+            },
+            {
+              "title": "Agent Skills in the SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/skills"
+            },
+            {
+              "title": "Plugins in the SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/plugins"
+            }
+          ]
+        },
+        {
+          "label": "Control and observability",
+          "pages": [
+            {
+              "title": "Configure permissions",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/permissions"
+            },
+            {
+              "title": "Intercept and control agent behavior with hooks",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/hooks"
+            },
+            {
+              "title": "Rewind file changes with checkpointing",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/file-checkpointing"
+            },
+            {
+              "title": "Track cost and usage",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/cost-tracking"
+            },
+            {
+              "title": "Observability with OpenTelemetry",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/observability"
+            },
+            {
+              "title": "Todo Lists",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/todo-tracking"
+            }
+          ]
+        },
+        {
+          "label": "Deployment",
+          "pages": [
+            {
+              "title": "Hosting the Agent SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/hosting"
+            },
+            {
+              "title": "Securely deploying AI agents",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment"
+            }
+          ]
+        },
+        {
+          "label": "SDK references",
+          "pages": [
+            {
+              "title": "TypeScript SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/typescript"
+            },
+            {
+              "title": "TypeScript V2 (preview)",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview"
+            },
+            {
+              "title": "Python SDK",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/python"
+            },
+            {
+              "title": "Migration Guide",
+              "canonical_url": "https://code.claude.com/docs/en/agent-sdk/migration-guide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What's New",
+      "landing_url": "https://code.claude.com/docs/en/whats-new",
+      "groups": [
+        {
+          "label": "What's New",
+          "pages": [
+            {
+              "title": "Week 14 \u00b7 Mar 30 \u2013 Apr 3",
+              "canonical_url": "https://code.claude.com/docs/en/whats-new/2026-w14"
+            },
+            {
+              "title": "Week 13 \u00b7 Mar 23\u201327",
+              "canonical_url": "https://code.claude.com/docs/en/whats-new/2026-w13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "landing_url": "https://code.claude.com/docs/en/legal-and-compliance",
+      "groups": [
+        {
+          "label": "Resources",
+          "pages": [
+            {
+              "title": "Legal and compliance",
+              "canonical_url": "https://code.claude.com/docs/en/legal-and-compliance"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
